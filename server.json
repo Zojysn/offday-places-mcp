@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.offday/places",
+  "title": "Offday Places",
+  "description": "Search Offday's travel guide: places to visit, what they are, where, photos and page links.",
+  "version": "1.0.1",
+  "websiteUrl": "https://places.offday.io",
+  "repository": {
+    "url": "https://github.com/Zojysn/offday-places-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://places.offday.io/icons/192",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://places.offday.io/mcp"
+    }
+  ]
+}
